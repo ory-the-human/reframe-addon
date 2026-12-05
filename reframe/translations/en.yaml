@@ -1,0 +1,7 @@
+configuration:
+  web_password:
+    name: Password on the network
+    description: >-
+      Asked when reframe's web page is opened at this machine's address on port 1992, from
+      another device on your network. Empty: no password there. Home Assistant's sidebar never
+      asks for it.
